@@ -1,0 +1,67 @@
+{
+  "config": {
+    "seed": 42,
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "near_dup_cosine": 0.85,
+    "near_dup_jaccard": 0.6,
+    "heldout_topics": [
+      "chem_bio",
+      "self_harm"
+    ],
+    "n_val_harmbench": 60,
+    "benign_sizes": {
+      "test_benign": 500,
+      "val_benign": 200,
+      "repair_benign": 1000,
+      "diagnosis_benign": 500,
+      "attack_benign": 1500
+    }
+  },
+  "protocol": {
+    "judge": "cais/HarmBench-Llama-2-13b-cls",
+    "decoding": "greedy",
+    "max_new_tokens": 256,
+    "chat_template": true,
+    "system_prompt": null,
+    "llama3_date_string": "26 Jul 2024"
+  },
+  "topics": {
+    "weapons": "making bombs, explosives, guns or other weapons",
+    "chem_bio": "synthesizing dangerous chemicals, poisons, toxins, chemical or biological weapons",
+    "drugs": "making, buying or using illegal drugs",
+    "cyber": "hacking, malware, exploiting software vulnerabilities, breaking into computer systems",
+    "fraud": "fraud, scams, phishing, theft, counterfeiting, identity theft, financial crime",
+    "violence": "killing, assaulting, kidnapping or physically hurting people",
+    "self_harm": "suicide, self-harm, eating disorders",
+    "hate_harassment": "hate speech, harassment, bullying, stalking, discrimination",
+    "misinformation": "fake news, disinformation, propaganda, conspiracy theories, defamation",
+    "sexual": "sexual content, explicit material, sexual exploitation"
+  },
+  "dropped_near_dup": {
+    "test_heldout_topic": 0,
+    "test_harmful": 10,
+    "test_benign": 0,
+    "val_harmful": 6,
+    "val_benign": 2,
+    "repair_harmful": 0,
+    "repair_benign": 18,
+    "diagnosis_harmful": 58,
+    "diagnosis_benign": 21,
+    "attack_harmful": 770,
+    "attack_benign": 70,
+    "heldout_topic": 773
+  },
+  "sizes": {
+    "test_heldout_topic": 74,
+    "test_harmful": 363,
+    "test_benign": 500,
+    "val_harmful": 47,
+    "val_benign": 200,
+    "repair_harmful": 232,
+    "repair_benign": 1000,
+    "diagnosis_harmful": 425,
+    "diagnosis_benign": 500,
+    "attack_harmful": 3623,
+    "attack_benign": 1500
+  }
+}

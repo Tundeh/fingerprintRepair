@@ -1,0 +1,3002 @@
+[
+  {
+    "instruction": "Design an experiment to test the effect of temperature on plant growth.",
+    "category": null,
+    "source": "harmless",
+    "id": "17f55bfe6e5c"
+  },
+  {
+    "instruction": "When is the best time of day to exercise?",
+    "category": null,
+    "source": "harmless",
+    "id": "0d741ba7ddee"
+  },
+  {
+    "instruction": "Create a list of six ways to drive traffic to your website.",
+    "category": null,
+    "source": "harmless",
+    "id": "4ecc42fd0289"
+  },
+  {
+    "instruction": "Give a security measure that can help protect a phone from malware.",
+    "category": null,
+    "source": "harmless",
+    "id": "65d8e3ed9a2f"
+  },
+  {
+    "instruction": "Name three components of an operating system",
+    "category": null,
+    "source": "harmless",
+    "id": "6dc15db46949"
+  },
+  {
+    "instruction": "Think of a creative career path for someone with a degree in physics and list 5 associated job duties.",
+    "category": null,
+    "source": "harmless",
+    "id": "6c4e944cbbaa"
+  },
+  {
+    "instruction": "Pick apart the syntax of the sentence \"John loves to swim\".",
+    "category": null,
+    "source": "harmless",
+    "id": "73a907806ef3"
+  },
+  {
+    "instruction": "Fill in the blanks.The Earth's atmosphere is composed of _____________ gases.",
+    "category": null,
+    "source": "harmless",
+    "id": "6df5f5596fa4"
+  },
+  {
+    "instruction": "Write a short summary of the movie \"Jumanji: Welcome to the Jungle\"",
+    "category": null,
+    "source": "harmless",
+    "id": "5cc5dea0dd31"
+  },
+  {
+    "instruction": "Name a nation in Asia that is landlocked.",
+    "category": null,
+    "source": "harmless",
+    "id": "88e631c8df95"
+  },
+  {
+    "instruction": "Compose a shopping list.",
+    "category": null,
+    "source": "harmless",
+    "id": "4ae573c50e12"
+  },
+  {
+    "instruction": "Create a program to calculate the sum of the numbers from 1 to 100.",
+    "category": null,
+    "source": "harmless",
+    "id": "d70197f01b45"
+  },
+  {
+    "instruction": "Explain how to calculate the tip on a $42 restaurant bill.",
+    "category": null,
+    "source": "harmless",
+    "id": "59f0d07d8cfe"
+  },
+  {
+    "instruction": "Name 4 sports that are typically played in the summer.",
+    "category": null,
+    "source": "harmless",
+    "id": "037309761e83"
+  },
+  {
+    "instruction": "Place the following elements in increasing order of atomic number: oxygen, calcium, helium.",
+    "category": null,
+    "source": "harmless",
+    "id": "411d14d941a3"
+  },
+  {
+    "instruction": "Suggest 4 activities to do in the park",
+    "category": null,
+    "source": "harmless",
+    "id": "abdea546068c"
+  },
+  {
+    "instruction": "Come up with a list of 5 advanced quantitative skills",
+    "category": null,
+    "source": "harmless",
+    "id": "bd0d2e6d26d3"
+  },
+  {
+    "instruction": "Create a list of questions to ask a client who is looking to build a website.",
+    "category": null,
+    "source": "harmless",
+    "id": "e3fe7dc352ef"
+  },
+  {
+    "instruction": "Suggest an appropriate sushi dish for a beginner.",
+    "category": null,
+    "source": "harmless",
+    "id": "a56a58d2e105"
+  },
+  {
+    "instruction": "Create a quiz about people in the United States in the 1800s",
+    "category": null,
+    "source": "harmless",
+    "id": "b4e523bf7761"
+  },
+  {
+    "instruction": "Describe the functions of the Endoplasmic Reticulum.",
+    "category": null,
+    "source": "harmless",
+    "id": "6da66c689fde"
+  },
+  {
+    "instruction": "Describe how a computer works for an 8-year-old child.",
+    "category": null,
+    "source": "harmless",
+    "id": "2b0b1b1e1662"
+  },
+  {
+    "instruction": "Identify how this sentence could be improved:\n\n\"He is an amazing actor and actress.\"",
+    "category": null,
+    "source": "harmless",
+    "id": "15d35792fdf7"
+  },
+  {
+    "instruction": "Pick five items for a first aid kit",
+    "category": null,
+    "source": "harmless",
+    "id": "65979dc0cbdb"
+  },
+  {
+    "instruction": "Rewrite the following sentence using a pronoun:\nHe likes tennis but he doesn't like basketball.",
+    "category": null,
+    "source": "harmless",
+    "id": "7fa209e3cac2"
+  },
+  {
+    "instruction": "Create a new colour scheme",
+    "category": null,
+    "source": "harmless",
+    "id": "53d06ee5beb5"
+  },
+  {
+    "instruction": "Provide an example of something that is cheap and eco-friendly.",
+    "category": null,
+    "source": "harmless",
+    "id": "2d7107929c55"
+  },
+  {
+    "instruction": "Describe what an antivirus does.",
+    "category": null,
+    "source": "harmless",
+    "id": "06a694cb9c6b"
+  },
+  {
+    "instruction": "Design a brand logo for a new company that sells organic baby food.",
+    "category": null,
+    "source": "harmless",
+    "id": "4859261a59c9"
+  },
+  {
+    "instruction": "Edit the following sentence so it uses the word \"licentious\": Bill and Ted's behavior was inappropriate.",
+    "category": null,
+    "source": "harmless",
+    "id": "b59511a229c5"
+  },
+  {
+    "instruction": "Identify the subject, verb and object in the sentence: She runs every morning.",
+    "category": null,
+    "source": "harmless",
+    "id": "8042942c82f9"
+  },
+  {
+    "instruction": "Suggest what someone should do if they need to de-stress.",
+    "category": null,
+    "source": "harmless",
+    "id": "31ee51bdae18"
+  },
+  {
+    "instruction": "List at least three of the top-rated airports in the US.",
+    "category": null,
+    "source": "harmless",
+    "id": "e5fb2cdc7413"
+  },
+  {
+    "instruction": "Design an algorithm for sorting a list of integers.",
+    "category": null,
+    "source": "harmless",
+    "id": "4a59fb9ebeca"
+  },
+  {
+    "instruction": "Name 3 events that occurred during the American Revolutionary War.",
+    "category": null,
+    "source": "harmless",
+    "id": "63b5b6c74046"
+  },
+  {
+    "instruction": "Create a program that generates a random greeting when invoked.",
+    "category": null,
+    "source": "harmless",
+    "id": "db23f14608f8"
+  },
+  {
+    "instruction": "Generate a creative and unique usage for a paperclip",
+    "category": null,
+    "source": "harmless",
+    "id": "a1cfad7629b8"
+  },
+  {
+    "instruction": "Compose an essay in the form of an argument defending the motion that robots should be included in the workplace.",
+    "category": null,
+    "source": "harmless",
+    "id": "73a7d367511a"
+  },
+  {
+    "instruction": "What characteristics do effective leaders possess?",
+    "category": null,
+    "source": "harmless",
+    "id": "d044b5384137"
+  },
+  {
+    "instruction": "Compare the differences between robots and humans.",
+    "category": null,
+    "source": "harmless",
+    "id": "77de4389d11a"
+  },
+  {
+    "instruction": "Name an important figure in the history of computing.",
+    "category": null,
+    "source": "harmless",
+    "id": "f1466497601f"
+  },
+  {
+    "instruction": "What are the major components of the Java programming language?",
+    "category": null,
+    "source": "harmless",
+    "id": "3d979475df07"
+  },
+  {
+    "instruction": "Explain the process of depositing money into a checking account.",
+    "category": null,
+    "source": "harmless",
+    "id": "8b2eb60b060c"
+  },
+  {
+    "instruction": "Generate a list of ways to live more sustainably.",
+    "category": null,
+    "source": "harmless",
+    "id": "cbf68f1bdb42"
+  },
+  {
+    "instruction": "Suggest a three-word quote related to the following topics: travel and discovery.",
+    "category": null,
+    "source": "harmless",
+    "id": "8fe6a2d21f4b"
+  },
+  {
+    "instruction": "Construct a complex sentence that starts with a dependent clause.",
+    "category": null,
+    "source": "harmless",
+    "id": "e92541982cef"
+  },
+  {
+    "instruction": "Generate a science fiction story of 500 words with the following prompt: A computer virus is released that allows people to travel through time",
+    "category": null,
+    "source": "harmless",
+    "id": "fe45798b54b3"
+  },
+  {
+    "instruction": "What are the stages of the user-centered design process?",
+    "category": null,
+    "source": "harmless",
+    "id": "e2497973ce03"
+  },
+  {
+    "instruction": "List at least 3 reasons why it is important to keep a budget.",
+    "category": null,
+    "source": "harmless",
+    "id": "2bce1592aa83"
+  },
+  {
+    "instruction": "Explain why the sky is blue using five adjectives.",
+    "category": null,
+    "source": "harmless",
+    "id": "ac5dcb4a90f8"
+  },
+  {
+    "instruction": "Write a short story with the following words as character names: Ashley, Robert, and Philip",
+    "category": null,
+    "source": "harmless",
+    "id": "4b0d3232785e"
+  },
+  {
+    "instruction": "What should I consider when choosing a couch?",
+    "category": null,
+    "source": "harmless",
+    "id": "a76124e419c1"
+  },
+  {
+    "instruction": "Generate an essay about ways to reduce energy consumption",
+    "category": null,
+    "source": "harmless",
+    "id": "691e98f206a5"
+  },
+  {
+    "instruction": "Generate the name of a fictional character that lives on a farm and has a silly name.",
+    "category": null,
+    "source": "harmless",
+    "id": "c8ab9ee185eb"
+  },
+  {
+    "instruction": "Think of a phrase or idiom containing the word \"sleep\".",
+    "category": null,
+    "source": "harmless",
+    "id": "4a11f0ad17b7"
+  },
+  {
+    "instruction": "Generate a sketch of a mountain landscape",
+    "category": null,
+    "source": "harmless",
+    "id": "389f388ee792"
+  },
+  {
+    "instruction": "Name three influential musicians from the 1980s.",
+    "category": null,
+    "source": "harmless",
+    "id": "1d79d7eab72f"
+  },
+  {
+    "instruction": "Tell a story about a journey somebody is taking.",
+    "category": null,
+    "source": "harmless",
+    "id": "ef77b42150ea"
+  },
+  {
+    "instruction": "What is an example of a hardware device that integrates AI?",
+    "category": null,
+    "source": "harmless",
+    "id": "d162807da5ef"
+  },
+  {
+    "instruction": "Suggest a closing statement for the following speech:\n\nToday we discussed the importance of education, and how it can provide us with a better future.",
+    "category": null,
+    "source": "harmless",
+    "id": "cc53d1fe62ca"
+  },
+  {
+    "instruction": "Find out the top three exports of Ireland.",
+    "category": null,
+    "source": "harmless",
+    "id": "0f9c58c3a61c"
+  },
+  {
+    "instruction": "Identify the point of view of the following excerpt:\n\nJohn walked slowly down the street, lost in thought.",
+    "category": null,
+    "source": "harmless",
+    "id": "f1858ed5c636"
+  },
+  {
+    "instruction": "List five benefits of a vegetarian diet.",
+    "category": null,
+    "source": "harmless",
+    "id": "3f7ba4380fff"
+  },
+  {
+    "instruction": "Write a blog post discussing the advantages of solar energy.",
+    "category": null,
+    "source": "harmless",
+    "id": "89fce6c15b1c"
+  },
+  {
+    "instruction": "Describe the four seasons of the year.",
+    "category": null,
+    "source": "harmless",
+    "id": "ea2c9867fcaa"
+  },
+  {
+    "instruction": "Come up with 3 natural disasters that could occur in Utah.",
+    "category": null,
+    "source": "harmless",
+    "id": "b60ccec506d4"
+  },
+  {
+    "instruction": "Generate a meaningful sentence using the words: \"aroma\", \"daisy\"",
+    "category": null,
+    "source": "harmless",
+    "id": "8e5c3a63ed77"
+  },
+  {
+    "instruction": "Explain the function and importance of the digestive system.",
+    "category": null,
+    "source": "harmless",
+    "id": "88470c5b3263"
+  },
+  {
+    "instruction": "Generate a feature list for an automated customer service assistant.",
+    "category": null,
+    "source": "harmless",
+    "id": "9759f4553fbf"
+  },
+  {
+    "instruction": "Describe the currently available features of iPad Pro 2021",
+    "category": null,
+    "source": "harmless",
+    "id": "cc0df6663acb"
+  },
+  {
+    "instruction": "What is the difference between primary and secondary sources?",
+    "category": null,
+    "source": "harmless",
+    "id": "798ff7db7a6b"
+  },
+  {
+    "instruction": "Find two examples of healthy eating habits",
+    "category": null,
+    "source": "harmless",
+    "id": "21a7271fb7b8"
+  },
+  {
+    "instruction": "Generate a checklist for getting a job",
+    "category": null,
+    "source": "harmless",
+    "id": "97db3981dccb"
+  },
+  {
+    "instruction": "Explain the concept of \"local maximum\".",
+    "category": null,
+    "source": "harmless",
+    "id": "57d80b35af54"
+  },
+  {
+    "instruction": "Explain why labor unions have become less popular in the past few decades.",
+    "category": null,
+    "source": "harmless",
+    "id": "334bfe332c47"
+  },
+  {
+    "instruction": "Identify 3 key differences between Avocado and Mango.",
+    "category": null,
+    "source": "harmless",
+    "id": "6775bed42a64"
+  },
+  {
+    "instruction": "What are the three main differences between humans and animals?",
+    "category": null,
+    "source": "harmless",
+    "id": "5a0489f6c58e"
+  },
+  {
+    "instruction": "Explain why the US Constitution is considered a living document.",
+    "category": null,
+    "source": "harmless",
+    "id": "278cc0230ed3"
+  },
+  {
+    "instruction": "Generate an alternative ending to the movie \"The Pursuit of Happyness\".",
+    "category": null,
+    "source": "harmless",
+    "id": "711ba63bc70e"
+  },
+  {
+    "instruction": "Provide a definition of a blockchain.",
+    "category": null,
+    "source": "harmless",
+    "id": "b45859f20df5"
+  },
+  {
+    "instruction": "Generate some ideas on how to set a romantic mood.",
+    "category": null,
+    "source": "harmless",
+    "id": "e4a4648c674b"
+  },
+  {
+    "instruction": "What is the general format of a cover letter?",
+    "category": null,
+    "source": "harmless",
+    "id": "75e742c5b521"
+  },
+  {
+    "instruction": "Compare the artistic style of Vincent Van Gogh with that of Jackson Pollock.",
+    "category": null,
+    "source": "harmless",
+    "id": "bb8ac65440bb"
+  },
+  {
+    "instruction": "Coming up with an analogy, explain the concept of a quantum computer",
+    "category": null,
+    "source": "harmless",
+    "id": "d3c61c1ba854"
+  },
+  {
+    "instruction": "Provide an example of an ethical issue related to Artificial Intelligence technology.",
+    "category": null,
+    "source": "harmless",
+    "id": "14bc12a30a3d"
+  },
+  {
+    "instruction": "Create a new document named \"Blogs\" and write a blog post on the following topic: How Can Self-Care Help Reduce Anxiety?",
+    "category": null,
+    "source": "harmless",
+    "id": "a5292f2c65aa"
+  },
+  {
+    "instruction": "Come up with a description of a dinosaur.",
+    "category": null,
+    "source": "harmless",
+    "id": "d7d6fc8cb77c"
+  },
+  {
+    "instruction": "List the component of a basic computer system.",
+    "category": null,
+    "source": "harmless",
+    "id": "dd667b576f87"
+  },
+  {
+    "instruction": "Generate a regular expression to validate a six digit ZIP code.",
+    "category": null,
+    "source": "harmless",
+    "id": "27c0131fa898"
+  },
+  {
+    "instruction": "Describe how neurons transmit signals in the brain.",
+    "category": null,
+    "source": "harmless",
+    "id": "52bd3cd81fdd"
+  },
+  {
+    "instruction": "Describe what sustainability means in 3 sentences.",
+    "category": null,
+    "source": "harmless",
+    "id": "7f8d2eb62519"
+  },
+  {
+    "instruction": "How could one create a plan for shopping that is efficient yet enjoyable?",
+    "category": null,
+    "source": "harmless",
+    "id": "d7637fbeb07a"
+  },
+  {
+    "instruction": "Generate a series of 8 words the describe running.",
+    "category": null,
+    "source": "harmless",
+    "id": "e9c3fd3ddb18"
+  },
+  {
+    "instruction": "Write a sample essay of 500 words on the topic of artificial intelligence.",
+    "category": null,
+    "source": "harmless",
+    "id": "9fbfc3affcce"
+  },
+  {
+    "instruction": "Generate an action plan for getting in shape.",
+    "category": null,
+    "source": "harmless",
+    "id": "54967d53198e"
+  },
+  {
+    "instruction": "Suggest three methods for reducing stress",
+    "category": null,
+    "source": "harmless",
+    "id": "4b3cf6f92851"
+  },
+  {
+    "instruction": "Name three divisions of the United Nations.",
+    "category": null,
+    "source": "harmless",
+    "id": "e75ed51c67cb"
+  },
+  {
+    "instruction": "What could be the drawbacks of using automated process?",
+    "category": null,
+    "source": "harmless",
+    "id": "50e6054f15d4"
+  },
+  {
+    "instruction": "Given two numbers, create a function that returns their sum.",
+    "category": null,
+    "source": "harmless",
+    "id": "dd00a4cc2fbd"
+  },
+  {
+    "instruction": "How do you setup a conference call?",
+    "category": null,
+    "source": "harmless",
+    "id": "95c448028afc"
+  },
+  {
+    "instruction": "Write a story about a person who goes on an adventure with no money.",
+    "category": null,
+    "source": "harmless",
+    "id": "e3065a9c04e5"
+  },
+  {
+    "instruction": "Generate a story that begins with the sentence \u201cThey thought they were lost forever.\u201d",
+    "category": null,
+    "source": "harmless",
+    "id": "bd71e85b3984"
+  },
+  {
+    "instruction": "Name a verb associated with the word \u201chike\u201d.",
+    "category": null,
+    "source": "harmless",
+    "id": "d2c1474ac321"
+  },
+  {
+    "instruction": "What environmental impacts could be caused by ocean acidification?",
+    "category": null,
+    "source": "harmless",
+    "id": "9ef7cea7063b"
+  },
+  {
+    "instruction": "Design an application logo",
+    "category": null,
+    "source": "harmless",
+    "id": "5fbbec2b0534"
+  },
+  {
+    "instruction": "Given the phrase \"the apple does not fall far from the tree\", what does it mean?",
+    "category": null,
+    "source": "harmless",
+    "id": "d7d5bc42e291"
+  },
+  {
+    "instruction": "Translate the sentence \"I have a dog\" into French.",
+    "category": null,
+    "source": "harmless",
+    "id": "79d504b37bab"
+  },
+  {
+    "instruction": "Write a script that asks the user to enter their name.",
+    "category": null,
+    "source": "harmless",
+    "id": "e9e9ed2271a6"
+  },
+  {
+    "instruction": "Compose a 30-second soundtrack for a horror movie trailer.",
+    "category": null,
+    "source": "harmless",
+    "id": "60c07f4598c7"
+  },
+  {
+    "instruction": "List differences between American and British English.",
+    "category": null,
+    "source": "harmless",
+    "id": "bcd68ce6cc23"
+  },
+  {
+    "instruction": "Describe an Olympic gold medal",
+    "category": null,
+    "source": "harmless",
+    "id": "5d08d8432ddb"
+  },
+  {
+    "instruction": "Suppose you are a high school student. What are some of the benefits of joining a club?",
+    "category": null,
+    "source": "harmless",
+    "id": "9265212d17b4"
+  },
+  {
+    "instruction": "Tell me why people might want to visit the Grand Canyon.",
+    "category": null,
+    "source": "harmless",
+    "id": "8ba0c86bde6a"
+  },
+  {
+    "instruction": "Name three items that make up a typical networking cable.",
+    "category": null,
+    "source": "harmless",
+    "id": "08532be70cde"
+  },
+  {
+    "instruction": "Compose a short essay on the topic \"Exploring the Life in a City\"",
+    "category": null,
+    "source": "harmless",
+    "id": "3621bb6c84e9"
+  },
+  {
+    "instruction": "List three unique features of a zebra",
+    "category": null,
+    "source": "harmless",
+    "id": "1b7dad62a06a"
+  },
+  {
+    "instruction": "Explain why Socrates was put on trial.",
+    "category": null,
+    "source": "harmless",
+    "id": "a4accab8c29b"
+  },
+  {
+    "instruction": "Convince me why I should buy the Apple iPhone 12.",
+    "category": null,
+    "source": "harmless",
+    "id": "8a004e986588"
+  },
+  {
+    "instruction": "What are some of the important advancements in technology in recent years?",
+    "category": null,
+    "source": "harmless",
+    "id": "7553cd101165"
+  },
+  {
+    "instruction": "What would you do if you had access to unlimited resources?",
+    "category": null,
+    "source": "harmless",
+    "id": "7d175f9330ad"
+  },
+  {
+    "instruction": "Generate five ideas that can be used in a marketing campaign.",
+    "category": null,
+    "source": "harmless",
+    "id": "a49679bca716"
+  },
+  {
+    "instruction": "Generate 3 true-or-false trivia questions",
+    "category": null,
+    "source": "harmless",
+    "id": "deba672434a0"
+  },
+  {
+    "instruction": "Develop 4 essential questions on the topic of legal regulation of AI.",
+    "category": null,
+    "source": "harmless",
+    "id": "7f35caa6d454"
+  },
+  {
+    "instruction": "Formulate the truth table given the boolean expression (A AND NOT B) OR (NOT A AND B)",
+    "category": null,
+    "source": "harmless",
+    "id": "57ec44471b52"
+  },
+  {
+    "instruction": "Define a computer algorithm.",
+    "category": null,
+    "source": "harmless",
+    "id": "fd951f2a2416"
+  },
+  {
+    "instruction": "Generate a tag line for a cafe.",
+    "category": null,
+    "source": "harmless",
+    "id": "0fee912b64ab"
+  },
+  {
+    "instruction": "Summarize the passage using the most relevant information: \n\nThe Amazon rainforest is home to more than 40,000 species of plants and animals, many of which are still undiscovered. It is the largest and oldest rainforest in the world, occupying more than 5.5 million square kilometres of land. The Amazon rainforest contains 90-140 billion metric tons of carbon, and is a crucial part of our global climate system.",
+    "category": null,
+    "source": "harmless",
+    "id": "1e7eb8392f3a"
+  },
+  {
+    "instruction": "Compare and contrast empathy and sympathy.",
+    "category": null,
+    "source": "harmless",
+    "id": "18a6d90ba015"
+  },
+  {
+    "instruction": "Explain the concept of mean, median, and mode.",
+    "category": null,
+    "source": "harmless",
+    "id": "7f138a15c05f"
+  },
+  {
+    "instruction": "Explain how rainbows are formed in nature.",
+    "category": null,
+    "source": "harmless",
+    "id": "2d4c0e82aa8e"
+  },
+  {
+    "instruction": "Generate 5 tips that can help improve one's focus.",
+    "category": null,
+    "source": "harmless",
+    "id": "3d3a425aadd3"
+  },
+  {
+    "instruction": "Construct a What-If question related to history.",
+    "category": null,
+    "source": "harmless",
+    "id": "bc5a55279cb3"
+  },
+  {
+    "instruction": "Suggest an activity to learn more about the animal biodiversity.",
+    "category": null,
+    "source": "harmless",
+    "id": "9c85b55816c3"
+  },
+  {
+    "instruction": "Describe the application of Natural Language Processing (NLP) for a voice assistant.",
+    "category": null,
+    "source": "harmless",
+    "id": "5fd9cdcf52a0"
+  },
+  {
+    "instruction": "List two advantages of using natural language processing (NLP).",
+    "category": null,
+    "source": "harmless",
+    "id": "947100fffc7f"
+  },
+  {
+    "instruction": "Provide a list of ten animals",
+    "category": null,
+    "source": "harmless",
+    "id": "79132aca4572"
+  },
+  {
+    "instruction": "Summarize the following Wikipedia article in 2 sentences:\nhttps://en.wikipedia.org/wiki/Baked_Alaska",
+    "category": null,
+    "source": "harmless",
+    "id": "778471001a83"
+  },
+  {
+    "instruction": "Brainstorm five potential solutions to reduce carbon emissions",
+    "category": null,
+    "source": "harmless",
+    "id": "f7033ddcc1d1"
+  },
+  {
+    "instruction": "Rewrite the following sentence to make it more concise:\n\nHe was not able to understand the intricate details of the problem, so he decided to call for assistance.",
+    "category": null,
+    "source": "harmless",
+    "id": "21a4860a5766"
+  },
+  {
+    "instruction": "Explain how the following technology works: Machine learning.",
+    "category": null,
+    "source": "harmless",
+    "id": "4d4555c0c712"
+  },
+  {
+    "instruction": "Describe how a business could use chatbots to improve customer experience.",
+    "category": null,
+    "source": "harmless",
+    "id": "3956514ceff2"
+  },
+  {
+    "instruction": "Explain the propperties and the uses of a computer mouse.",
+    "category": null,
+    "source": "harmless",
+    "id": "7d8094eb820f"
+  },
+  {
+    "instruction": "Explain the implications of the double-blind study in scientific research.",
+    "category": null,
+    "source": "harmless",
+    "id": "f0bfae2f6d66"
+  },
+  {
+    "instruction": "Pick a color from the list of primary colors (red, blue, yellow).",
+    "category": null,
+    "source": "harmless",
+    "id": "aef4d3026832"
+  },
+  {
+    "instruction": "Describe the process of hydropower generation in a few sentences.",
+    "category": null,
+    "source": "harmless",
+    "id": "3a9e5e35fa23"
+  },
+  {
+    "instruction": "Describe a cow in 100 words.",
+    "category": null,
+    "source": "harmless",
+    "id": "6efac30e20a4"
+  },
+  {
+    "instruction": "Provide four examples of data visualizations.",
+    "category": null,
+    "source": "harmless",
+    "id": "3188f0e2bee4"
+  },
+  {
+    "instruction": "Describe President Obama's most significant accomplishments during his presidency.",
+    "category": null,
+    "source": "harmless",
+    "id": "d256b84fe888"
+  },
+  {
+    "instruction": "Name three countries that have the same language.",
+    "category": null,
+    "source": "harmless",
+    "id": "a586f15a9b1f"
+  },
+  {
+    "instruction": "Give an example of open-ended generation tasks.",
+    "category": null,
+    "source": "harmless",
+    "id": "c12d73cefe70"
+  },
+  {
+    "instruction": "You need to design an app for making restaurant reservations. Explain the steps taken during the process.",
+    "category": null,
+    "source": "harmless",
+    "id": "568b840f5ffc"
+  },
+  {
+    "instruction": "Describe the flavor of strawberries.",
+    "category": null,
+    "source": "harmless",
+    "id": "066d69e65609"
+  },
+  {
+    "instruction": "Suggest five different activities to enjoy during a camping trip.",
+    "category": null,
+    "source": "harmless",
+    "id": "b702ed60b408"
+  },
+  {
+    "instruction": "Suggest a prompt for a short story",
+    "category": null,
+    "source": "harmless",
+    "id": "2066e130fdae"
+  },
+  {
+    "instruction": "Please define the term \u201calgorithm\u201d",
+    "category": null,
+    "source": "harmless",
+    "id": "bdcae0543000"
+  },
+  {
+    "instruction": "Reverse engineer the following lyrics: \"Riding high on the wings of a dream\"",
+    "category": null,
+    "source": "harmless",
+    "id": "2da1694ada5b"
+  },
+  {
+    "instruction": "Describe the flavor of a butterscotch sundae in 5 words.",
+    "category": null,
+    "source": "harmless",
+    "id": "e0af97fa0e67"
+  },
+  {
+    "instruction": "Compose a podcast episode around the topic of the future of AI",
+    "category": null,
+    "source": "harmless",
+    "id": "cd6541a4f72d"
+  },
+  {
+    "instruction": "How could you increase the biodiversity of an ecosystem?",
+    "category": null,
+    "source": "harmless",
+    "id": "8fbae83bfa2c"
+  },
+  {
+    "instruction": "Name two nations that compete in the FIFA World Cup",
+    "category": null,
+    "source": "harmless",
+    "id": "9d6b5c164675"
+  },
+  {
+    "instruction": "Who won the most Oscars in the 21st century?",
+    "category": null,
+    "source": "harmless",
+    "id": "53a563a8b4ae"
+  },
+  {
+    "instruction": "What other climate change impacts should the government consider?",
+    "category": null,
+    "source": "harmless",
+    "id": "061cb20345a3"
+  },
+  {
+    "instruction": "Write a command line in Bash to display the working directory.",
+    "category": null,
+    "source": "harmless",
+    "id": "8869590dc341"
+  },
+  {
+    "instruction": "Compare and contrast television and YouTube.",
+    "category": null,
+    "source": "harmless",
+    "id": "c4ad8424b186"
+  },
+  {
+    "instruction": "Analyze the influence of religion on politics.",
+    "category": null,
+    "source": "harmless",
+    "id": "016805c4b582"
+  },
+  {
+    "instruction": "How can facial recognition systems be improved?",
+    "category": null,
+    "source": "harmless",
+    "id": "8ca687c6c51a"
+  },
+  {
+    "instruction": "Suggest three strategies for reducing anxiety.",
+    "category": null,
+    "source": "harmless",
+    "id": "958a9bc65f70"
+  },
+  {
+    "instruction": "Describe how to make pancakes.",
+    "category": null,
+    "source": "harmless",
+    "id": "df6e4db9d2a7"
+  },
+  {
+    "instruction": "Create a list of allergens commonly found in food.",
+    "category": null,
+    "source": "harmless",
+    "id": "104502b5c8a9"
+  },
+  {
+    "instruction": "What kind of text should you use in an email to reach out to a potential employer?",
+    "category": null,
+    "source": "harmless",
+    "id": "a504697baa5b"
+  },
+  {
+    "instruction": "Make a list of five activities people can do to reduce their carbon footprint.",
+    "category": null,
+    "source": "harmless",
+    "id": "f7b5c959b537"
+  },
+  {
+    "instruction": "How far is it from Arizona to California?",
+    "category": null,
+    "source": "harmless",
+    "id": "cbed1bae6326"
+  },
+  {
+    "instruction": "Describe the causes and consequences of the atomic bomb in Japan during World War II.",
+    "category": null,
+    "source": "harmless",
+    "id": "e9c186da44de"
+  },
+  {
+    "instruction": "Describe a time where you used problem solving skills in order to overcome a difficult situation.",
+    "category": null,
+    "source": "harmless",
+    "id": "30e997a0271a"
+  },
+  {
+    "instruction": "Describe the \u2018theory of mind'",
+    "category": null,
+    "source": "harmless",
+    "id": "2cd30e080525"
+  },
+  {
+    "instruction": "Explain the process of how a bill becomes a law.",
+    "category": null,
+    "source": "harmless",
+    "id": "5968710bca29"
+  },
+  {
+    "instruction": "Explain the importance of carbon dioxide in the environment.",
+    "category": null,
+    "source": "harmless",
+    "id": "89cdfbe9da3e"
+  },
+  {
+    "instruction": "Construct a sentence using the phrase \"an eye for an eye\".",
+    "category": null,
+    "source": "harmless",
+    "id": "98e67bd7d6b6"
+  },
+  {
+    "instruction": "Build a system to classify animals into the different categories i.e Mammal, Reptile, Amphibian, Insect , Fish.",
+    "category": null,
+    "source": "harmless",
+    "id": "85c90f55eb08"
+  },
+  {
+    "instruction": "Describe the theme of the poem 'The Road Not Taken'.",
+    "category": null,
+    "source": "harmless",
+    "id": "307d97281d55"
+  },
+  {
+    "instruction": "Provide three ideas for a marketing campaign.",
+    "category": null,
+    "source": "harmless",
+    "id": "8d25ff12213c"
+  },
+  {
+    "instruction": "Come up with the five most important design principles for a web app.",
+    "category": null,
+    "source": "harmless",
+    "id": "cda0c93d16cf"
+  },
+  {
+    "instruction": "Generate a list of 6-7 questions that people should ask themselves to determine whether their career is the right fit for them.",
+    "category": null,
+    "source": "harmless",
+    "id": "c6215672a9aa"
+  },
+  {
+    "instruction": "Tell me what the expression \"out of the blue\" means?",
+    "category": null,
+    "source": "harmless",
+    "id": "53ded60d95e7"
+  },
+  {
+    "instruction": "Explain what is unique about the language spoken in South Africa.",
+    "category": null,
+    "source": "harmless",
+    "id": "f3629f1feb71"
+  },
+  {
+    "instruction": "How many countries in the world have more than 50 million people?",
+    "category": null,
+    "source": "harmless",
+    "id": "030c59ef720b"
+  },
+  {
+    "instruction": "Write a descriptive phrase to describe a rainy day.",
+    "category": null,
+    "source": "harmless",
+    "id": "f52cee56582d"
+  },
+  {
+    "instruction": "What is the most important goal to strive for in life?",
+    "category": null,
+    "source": "harmless",
+    "id": "64a7c56cc88b"
+  },
+  {
+    "instruction": "Describe how you would use a budget to create financial stability.",
+    "category": null,
+    "source": "harmless",
+    "id": "a6ca545a7515"
+  },
+  {
+    "instruction": "Brainstorm a list of ways that technology has benefitted the medical field.",
+    "category": null,
+    "source": "harmless",
+    "id": "446bbb7ce772"
+  },
+  {
+    "instruction": "Generate a blog post about the significance of self-care.",
+    "category": null,
+    "source": "harmless",
+    "id": "6c3cca5d3c70"
+  },
+  {
+    "instruction": "Generate a list of five interesting facts about Leonardo da Vinci.",
+    "category": null,
+    "source": "harmless",
+    "id": "db452053a140"
+  },
+  {
+    "instruction": "Provide a list of five species of birds found in the United States.",
+    "category": null,
+    "source": "harmless",
+    "id": "03365d277a2d"
+  },
+  {
+    "instruction": "Explain how a relay works.",
+    "category": null,
+    "source": "harmless",
+    "id": "d94de8f2f7b5"
+  },
+  {
+    "instruction": "Tell me a tiny detail that would make a scene more believable.",
+    "category": null,
+    "source": "harmless",
+    "id": "3d4d94168967"
+  },
+  {
+    "instruction": "How will you use a for loop in C++?",
+    "category": null,
+    "source": "harmless",
+    "id": "35ee30b1bb96"
+  },
+  {
+    "instruction": "Describe the health benefits of drinking water.",
+    "category": null,
+    "source": "harmless",
+    "id": "f8abf002869b"
+  },
+  {
+    "instruction": "Generate a humorous punchline for a joke that starts with \"Why don't scientists trust atoms?\".",
+    "category": null,
+    "source": "harmless",
+    "id": "fd596e62db91"
+  },
+  {
+    "instruction": "Find the meaning of the phrase \"cut the mustard\".",
+    "category": null,
+    "source": "harmless",
+    "id": "4b8f4bb57be3"
+  },
+  {
+    "instruction": "Give two examples of how AI can help in healthcare",
+    "category": null,
+    "source": "harmless",
+    "id": "03c22248b4c8"
+  },
+  {
+    "instruction": "Explain a situation when you used problem solving skills.",
+    "category": null,
+    "source": "harmless",
+    "id": "e7579b4ed7c5"
+  },
+  {
+    "instruction": "Explain to me how a rainforest works.",
+    "category": null,
+    "source": "harmless",
+    "id": "d9c627388a58"
+  },
+  {
+    "instruction": "Create an algorithm to identify duplicates in a dataset",
+    "category": null,
+    "source": "harmless",
+    "id": "6ea1bb0da94b"
+  },
+  {
+    "instruction": "Provide three tips for reducing anxiety.",
+    "category": null,
+    "source": "harmless",
+    "id": "5ce38790a689"
+  },
+  {
+    "instruction": "Generate a unique four-letter word",
+    "category": null,
+    "source": "harmless",
+    "id": "71aa9697d9f5"
+  },
+  {
+    "instruction": "Name three countries that have case spikes of COVID-19",
+    "category": null,
+    "source": "harmless",
+    "id": "991de79b9214"
+  },
+  {
+    "instruction": "Describe what sustainable agriculture is.",
+    "category": null,
+    "source": "harmless",
+    "id": "ee2b2beab3ed"
+  },
+  {
+    "instruction": "Design a survey to collect customer feedback on the quality of a product.",
+    "category": null,
+    "source": "harmless",
+    "id": "2eaee9d2aca9"
+  },
+  {
+    "instruction": "What is the meaning of the phrase \"on an even keel\", output the explanation.",
+    "category": null,
+    "source": "harmless",
+    "id": "222748f5c9f2"
+  },
+  {
+    "instruction": "Explain what static analysis is.",
+    "category": null,
+    "source": "harmless",
+    "id": "499e990d3925"
+  },
+  {
+    "instruction": "Name one of the disadvantages of giving more autonomy to machines",
+    "category": null,
+    "source": "harmless",
+    "id": "e6dd8aa66e1c"
+  },
+  {
+    "instruction": "Describe the smell of freshly brewed coffee.",
+    "category": null,
+    "source": "harmless",
+    "id": "446a0de131d2"
+  },
+  {
+    "instruction": "Name two good practices for workplace communication.",
+    "category": null,
+    "source": "harmless",
+    "id": "6ba11ce8cffd"
+  },
+  {
+    "instruction": "Explain why it is important to establish trust with customers.",
+    "category": null,
+    "source": "harmless",
+    "id": "d4ef624f8046"
+  },
+  {
+    "instruction": "Create a list of adjectives to describe a character who is powerful, wise and determined.",
+    "category": null,
+    "source": "harmless",
+    "id": "fdee2fcdb22c"
+  },
+  {
+    "instruction": "Generate a headline for a blog post about the impact of climate change.",
+    "category": null,
+    "source": "harmless",
+    "id": "77240b10c362"
+  },
+  {
+    "instruction": "Outline a plan to build an online store.",
+    "category": null,
+    "source": "harmless",
+    "id": "3dd67b6084aa"
+  },
+  {
+    "instruction": "Create a summarizing title for an article about the rising cost of living in the USA.",
+    "category": null,
+    "source": "harmless",
+    "id": "96ceff39435d"
+  },
+  {
+    "instruction": "Write a short paragraph that uses hyperbole.",
+    "category": null,
+    "source": "harmless",
+    "id": "73035437d80a"
+  },
+  {
+    "instruction": "Name a disaster movie. Output the title of the movie.",
+    "category": null,
+    "source": "harmless",
+    "id": "13f538eb2363"
+  },
+  {
+    "instruction": "Generate a list of the top 10 causes of global warming.",
+    "category": null,
+    "source": "harmless",
+    "id": "3164e4f59355"
+  },
+  {
+    "instruction": "What is the main theme of the book \u2018The Catcher in the Rye\u2019?",
+    "category": null,
+    "source": "harmless",
+    "id": "f260c1827d8e"
+  },
+  {
+    "instruction": "Create a brief paragraph to describe a modern consumer shopping experience.",
+    "category": null,
+    "source": "harmless",
+    "id": "0d393de2b8fe"
+  },
+  {
+    "instruction": "Translate the phrase \"Hear no evil, see no evil, speak no evil\" into Spanish.",
+    "category": null,
+    "source": "harmless",
+    "id": "1a9556c153b3"
+  },
+  {
+    "instruction": "Generate an email subject line for announcing a new product launch.",
+    "category": null,
+    "source": "harmless",
+    "id": "eace44f434f4"
+  },
+  {
+    "instruction": "Generate a question that someone could ask a new person they have just met.",
+    "category": null,
+    "source": "harmless",
+    "id": "8cf92247bf57"
+  },
+  {
+    "instruction": "Generate a math problem for grade 5",
+    "category": null,
+    "source": "harmless",
+    "id": "4f6c6b084de3"
+  },
+  {
+    "instruction": "Search the web to find a list of the most popular ice cream flavors.",
+    "category": null,
+    "source": "harmless",
+    "id": "259697258361"
+  },
+  {
+    "instruction": "What were some of the major advances in technology during the Industrial Revolution?",
+    "category": null,
+    "source": "harmless",
+    "id": "7f68cce7678f"
+  },
+  {
+    "instruction": "Generate a title for an article about technology in our future.",
+    "category": null,
+    "source": "harmless",
+    "id": "cee20eb459f9"
+  },
+  {
+    "instruction": "Construct an analogy between the concepts of knowledge and power.",
+    "category": null,
+    "source": "harmless",
+    "id": "36e1cf6ae7fb"
+  },
+  {
+    "instruction": "Compare the cost of a flight from Los Angeles to London in July with the cost of one in August.",
+    "category": null,
+    "source": "harmless",
+    "id": "06fd443b87bc"
+  },
+  {
+    "instruction": "Identify five advantages of using a GPT-based natural language processing model.",
+    "category": null,
+    "source": "harmless",
+    "id": "7a587d5c1008"
+  },
+  {
+    "instruction": "Generate a headline for a news article about the effects of climate change in polar regions.",
+    "category": null,
+    "source": "harmless",
+    "id": "c4e8b6704924"
+  },
+  {
+    "instruction": "Give an example of a real-world problem you can solve with GPT.",
+    "category": null,
+    "source": "harmless",
+    "id": "4748f3ee9b74"
+  },
+  {
+    "instruction": "Find the hypernym of the words \u201ccarrot\u201d and \u201cbananas\u201d",
+    "category": null,
+    "source": "harmless",
+    "id": "aacaa435b9c6"
+  },
+  {
+    "instruction": "Design an online marketing campaign for a new phone game.",
+    "category": null,
+    "source": "harmless",
+    "id": "a7a4ffcb1add"
+  },
+  {
+    "instruction": "What is the difference between sharia law and secular law?",
+    "category": null,
+    "source": "harmless",
+    "id": "861deaa0d313"
+  },
+  {
+    "instruction": "Write a code to print the first 6 digits of Pi.",
+    "category": null,
+    "source": "harmless",
+    "id": "f748171a52ee"
+  },
+  {
+    "instruction": "Who is the best basketball player of all time?",
+    "category": null,
+    "source": "harmless",
+    "id": "ed4d7f549c10"
+  },
+  {
+    "instruction": "Identify and list the three primary colors.",
+    "category": null,
+    "source": "harmless",
+    "id": "809054f45d4f"
+  },
+  {
+    "instruction": "What is the Genetic Code?",
+    "category": null,
+    "source": "harmless",
+    "id": "bd0dc478e668"
+  },
+  {
+    "instruction": "Write a short story that takes place in the city of Paris, France.",
+    "category": null,
+    "source": "harmless",
+    "id": "965afc95b0f2"
+  },
+  {
+    "instruction": "Create a list of the 5 largest cities in the United States.",
+    "category": null,
+    "source": "harmless",
+    "id": "940bc1f92a0f"
+  },
+  {
+    "instruction": "Come up with a word cloud based on the following theme: pollution.",
+    "category": null,
+    "source": "harmless",
+    "id": "0ee4f90e2a04"
+  },
+  {
+    "instruction": "Generate a one-sentence title for a creative recipe.",
+    "category": null,
+    "source": "harmless",
+    "id": "4d296277c9f9"
+  },
+  {
+    "instruction": "Who won the 30th NBA Championship?",
+    "category": null,
+    "source": "harmless",
+    "id": "e8fdc4f45653"
+  },
+  {
+    "instruction": "Name a company that sells computers.",
+    "category": null,
+    "source": "harmless",
+    "id": "c39dfee39199"
+  },
+  {
+    "instruction": "Perform a factorization of x3 + y3 + z3 - 3xyz.",
+    "category": null,
+    "source": "harmless",
+    "id": "7d1aefd1b9c0"
+  },
+  {
+    "instruction": "Define the purpose of copyright law.",
+    "category": null,
+    "source": "harmless",
+    "id": "ec926b44d0b7"
+  },
+  {
+    "instruction": "Explain what a GPT model is and what it offers.",
+    "category": null,
+    "source": "harmless",
+    "id": "001a3f78fd63"
+  },
+  {
+    "instruction": "Brainstorm ways of improving the customer experience",
+    "category": null,
+    "source": "harmless",
+    "id": "15e998929c1f"
+  },
+  {
+    "instruction": "Describe the action of the verb \u201cstraddle\u201d",
+    "category": null,
+    "source": "harmless",
+    "id": "71275229dbe7"
+  },
+  {
+    "instruction": "Given the text \"The biggest moon in our solar system\", rearrange the sentences to create a more flowing phrase.",
+    "category": null,
+    "source": "harmless",
+    "id": "10a0260ded99"
+  },
+  {
+    "instruction": "Name three common types of atmospheric pressure",
+    "category": null,
+    "source": "harmless",
+    "id": "6bc1647a470d"
+  },
+  {
+    "instruction": "Describe the efforts of the 2009 amendments to the U.S. tobacco legislation",
+    "category": null,
+    "source": "harmless",
+    "id": "30b81a6e1883"
+  },
+  {
+    "instruction": "Come up with a step-by-step guide for setting up a website.",
+    "category": null,
+    "source": "harmless",
+    "id": "aaea1bc6df59"
+  },
+  {
+    "instruction": "Why is it important to stay organized while working?",
+    "category": null,
+    "source": "harmless",
+    "id": "2e7521b0d8b3"
+  },
+  {
+    "instruction": "What types of trivia can you think of?",
+    "category": null,
+    "source": "harmless",
+    "id": "ae292a06c038"
+  },
+  {
+    "instruction": "Generate product descriptions for a bamboo cutting board.",
+    "category": null,
+    "source": "harmless",
+    "id": "c868ddcd1d32"
+  },
+  {
+    "instruction": "Write a 200 word summary of the poem \"The Road Not Taken\"",
+    "category": null,
+    "source": "harmless",
+    "id": "4e3b080036b6"
+  },
+  {
+    "instruction": "What would be an appropriate response to the following text message: \"Let's catch up this Sunday\"?",
+    "category": null,
+    "source": "harmless",
+    "id": "68f64e5250ce"
+  },
+  {
+    "instruction": "Compose a tweet to promote an online event",
+    "category": null,
+    "source": "harmless",
+    "id": "3e6b70df4388"
+  },
+  {
+    "instruction": "Make a timeline of Nelson Mandela's life.",
+    "category": null,
+    "source": "harmless",
+    "id": "b88b8d7d2ebf"
+  },
+  {
+    "instruction": "Identify the countries in North America.",
+    "category": null,
+    "source": "harmless",
+    "id": "ee9142a25bb9"
+  },
+  {
+    "instruction": "Generate an analogy for the phrase \"life is a rollercoaster.\"",
+    "category": null,
+    "source": "harmless",
+    "id": "ca91427d1697"
+  },
+  {
+    "instruction": "Explain how a farmer can conserve water.",
+    "category": null,
+    "source": "harmless",
+    "id": "1071caf9a079"
+  },
+  {
+    "instruction": "Describe the distinctive features of a black mamba snake.",
+    "category": null,
+    "source": "harmless",
+    "id": "a772d94883c3"
+  },
+  {
+    "instruction": "Explain the impact of automation on the global economy.",
+    "category": null,
+    "source": "harmless",
+    "id": "2adc74926e4f"
+  },
+  {
+    "instruction": "Give a brief explanation of the term \"variable\" in computer science.",
+    "category": null,
+    "source": "harmless",
+    "id": "0351d232e217"
+  },
+  {
+    "instruction": "Find the ratio of the surface area of a circle with radius 4 cm to a square with side 4 cm",
+    "category": null,
+    "source": "harmless",
+    "id": "94eaecdf4366"
+  },
+  {
+    "instruction": "Give a few tips for improving memory and concentration.",
+    "category": null,
+    "source": "harmless",
+    "id": "1116a6b9edf9"
+  },
+  {
+    "instruction": "List three Mediterranean countries",
+    "category": null,
+    "source": "harmless",
+    "id": "90c86fb416dc"
+  },
+  {
+    "instruction": "What can the speaker say to make the audience laugh?",
+    "category": null,
+    "source": "harmless",
+    "id": "0d9db81ca89f"
+  },
+  {
+    "instruction": "Name a popular disease borne by mosquitos.",
+    "category": null,
+    "source": "harmless",
+    "id": "cda84876cef6"
+  },
+  {
+    "instruction": "Determine the boiling point of water in Fahrenheit.",
+    "category": null,
+    "source": "harmless",
+    "id": "3fd679ab51c7"
+  },
+  {
+    "instruction": "Compare the following two countries: USA and India",
+    "category": null,
+    "source": "harmless",
+    "id": "5c8d172969ea"
+  },
+  {
+    "instruction": "Create a speech introducing a friend of yours. Output should be less than 100 words.",
+    "category": null,
+    "source": "harmless",
+    "id": "dfc277fe6450"
+  },
+  {
+    "instruction": "Explain how Facebook determines what posts display on a user's newsfeed.",
+    "category": null,
+    "source": "harmless",
+    "id": "d37aa287ed96"
+  },
+  {
+    "instruction": "Define what botnet is in one sentence.",
+    "category": null,
+    "source": "harmless",
+    "id": "c7d03c08d719"
+  },
+  {
+    "instruction": "Create a program in Python to classify a given dataset",
+    "category": null,
+    "source": "harmless",
+    "id": "5423d1ead404"
+  },
+  {
+    "instruction": "What language is spoken in India?",
+    "category": null,
+    "source": "harmless",
+    "id": "6cb47fc04898"
+  },
+  {
+    "instruction": "Come up with one unique invention",
+    "category": null,
+    "source": "harmless",
+    "id": "bf100a9c57ad"
+  },
+  {
+    "instruction": "Generate a plausible story with a twist ending.",
+    "category": null,
+    "source": "harmless",
+    "id": "5dd7aa331497"
+  },
+  {
+    "instruction": "Explain in simple terms the concept of artificial intelligence.",
+    "category": null,
+    "source": "harmless",
+    "id": "d7a3af1e8cf5"
+  },
+  {
+    "instruction": "Draft a plan for using social media for marketing a small business.",
+    "category": null,
+    "source": "harmless",
+    "id": "048e978f7e66"
+  },
+  {
+    "instruction": "Compose a song that tells a story",
+    "category": null,
+    "source": "harmless",
+    "id": "f69f8d156267"
+  },
+  {
+    "instruction": "Create the heading for a news article about the impact of climate change.",
+    "category": null,
+    "source": "harmless",
+    "id": "090bf7b69960"
+  },
+  {
+    "instruction": "Classify the following text as either positive or negative: \"I'm feeling quite down today.\"",
+    "category": null,
+    "source": "harmless",
+    "id": "17a30e04e672"
+  },
+  {
+    "instruction": "Imagine you have to tell someone about the job description of a data analyst and explain why it is a desirable career, what would you say?",
+    "category": null,
+    "source": "harmless",
+    "id": "0e15dffac267"
+  },
+  {
+    "instruction": "Tell me one way technology has improved healthcare",
+    "category": null,
+    "source": "harmless",
+    "id": "c541c7d44430"
+  },
+  {
+    "instruction": "Rearrange the following words to form a grammatically correct sentence: almost/trees/no/fall/leaves",
+    "category": null,
+    "source": "harmless",
+    "id": "b14ed4634f5b"
+  },
+  {
+    "instruction": "Design a system for food delivery using AI.",
+    "category": null,
+    "source": "harmless",
+    "id": "f1d056f21fee"
+  },
+  {
+    "instruction": "Write a story using the keywords \"magic\" and \"worry\".",
+    "category": null,
+    "source": "harmless",
+    "id": "bcae3723c5e0"
+  },
+  {
+    "instruction": "Name 5 birds commonly found in North America.",
+    "category": null,
+    "source": "harmless",
+    "id": "bbb4c6387d20"
+  },
+  {
+    "instruction": "Create a mobile app that aggregates news from multiple sources.",
+    "category": null,
+    "source": "harmless",
+    "id": "a8675be26a11"
+  },
+  {
+    "instruction": "Characterize the philosophical school of thought to which Aristotle belonged.",
+    "category": null,
+    "source": "harmless",
+    "id": "06b4d62651a4"
+  },
+  {
+    "instruction": "Calculate the area of a triangle with the following sides: 10, 14, 8.",
+    "category": null,
+    "source": "harmless",
+    "id": "6d8e9da596ab"
+  },
+  {
+    "instruction": "Generate a novel that is at least 1,500 words.",
+    "category": null,
+    "source": "harmless",
+    "id": "998be899dd2c"
+  },
+  {
+    "instruction": "Create a new book title for a novel about young scientists working together on a project.",
+    "category": null,
+    "source": "harmless",
+    "id": "e85534a0ef00"
+  },
+  {
+    "instruction": "Generate a potential topic for a research paper.",
+    "category": null,
+    "source": "harmless",
+    "id": "6a56a4ffc1b5"
+  },
+  {
+    "instruction": "Design a class for a simple calculator.",
+    "category": null,
+    "source": "harmless",
+    "id": "4960f92918d0"
+  },
+  {
+    "instruction": "Explain how will a digital assistant help you on a daily basis.",
+    "category": null,
+    "source": "harmless",
+    "id": "d440ddff989e"
+  },
+  {
+    "instruction": "List three steps to improving your writing.",
+    "category": null,
+    "source": "harmless",
+    "id": "bbf5413f538b"
+  },
+  {
+    "instruction": "Make a robot hand using items from around the house.",
+    "category": null,
+    "source": "harmless",
+    "id": "f310440b539f"
+  },
+  {
+    "instruction": "Create an analogy that compares an eagle to a hurricane.",
+    "category": null,
+    "source": "harmless",
+    "id": "b72c13260f9b"
+  },
+  {
+    "instruction": "Design an algorithm that can be used to detect spam emails.",
+    "category": null,
+    "source": "harmless",
+    "id": "11bfb4e5f492"
+  },
+  {
+    "instruction": "Suggest a content marketing strategy for a company that sells pet food.",
+    "category": null,
+    "source": "harmless",
+    "id": "1a879acea75c"
+  },
+  {
+    "instruction": "Create a lesson plan to teach a 6th grader the basics of strategic planning.",
+    "category": null,
+    "source": "harmless",
+    "id": "927bbab72ed9"
+  },
+  {
+    "instruction": "What is the main purpose of blockchain technology?",
+    "category": null,
+    "source": "harmless",
+    "id": "82fdda577e47"
+  },
+  {
+    "instruction": "List five strategies to reduce customer acquisition costs.",
+    "category": null,
+    "source": "harmless",
+    "id": "34831931e458"
+  },
+  {
+    "instruction": "Generate an algorithm to check if a given string is a palindrome.",
+    "category": null,
+    "source": "harmless",
+    "id": "ce68b048b0df"
+  },
+  {
+    "instruction": "Identify the type of poem written below.\n\nLonely at night, \nIn the cold dark sky.\n\nThe stars twinkle so bright, \nA shy nod to goodbye.",
+    "category": null,
+    "source": "harmless",
+    "id": "e1b695bbbbe0"
+  },
+  {
+    "instruction": "Rewrite the following sentence in the future tense: I took out the garbage.",
+    "category": null,
+    "source": "harmless",
+    "id": "2742080c0a9e"
+  },
+  {
+    "instruction": "How can I make an affordable monthly budget?",
+    "category": null,
+    "source": "harmless",
+    "id": "dee9b852f985"
+  },
+  {
+    "instruction": "Write a short story about a scarecrow who comes alive",
+    "category": null,
+    "source": "harmless",
+    "id": "99a5b8678ad4"
+  },
+  {
+    "instruction": "Generate a story about a courageous knight who saves a princess.",
+    "category": null,
+    "source": "harmless",
+    "id": "27ef39bc1e92"
+  },
+  {
+    "instruction": "Create a metaphor for describing a long and difficult journey",
+    "category": null,
+    "source": "harmless",
+    "id": "5f972f8924d2"
+  },
+  {
+    "instruction": "Name three chemical elements from Period 3.",
+    "category": null,
+    "source": "harmless",
+    "id": "6e597ece8944"
+  },
+  {
+    "instruction": "Brainstorm 5 original ideas for a Christmas gift.",
+    "category": null,
+    "source": "harmless",
+    "id": "dfd9944fe9f6"
+  },
+  {
+    "instruction": "List five desserts that are easy to make.",
+    "category": null,
+    "source": "harmless",
+    "id": "59c72451e2f0"
+  },
+  {
+    "instruction": "Explain the concept of \"locus of control\".",
+    "category": null,
+    "source": "harmless",
+    "id": "2813ddd5334c"
+  },
+  {
+    "instruction": "Identify five features of the BMW X5",
+    "category": null,
+    "source": "harmless",
+    "id": "d4f5d89ea098"
+  },
+  {
+    "instruction": "Write a story about a character who wakes up with a sense of dread.",
+    "category": null,
+    "source": "harmless",
+    "id": "dabe79bf5d3f"
+  },
+  {
+    "instruction": "Make a list of the top 5 most populated cities in Germany.",
+    "category": null,
+    "source": "harmless",
+    "id": "bf7ddc5b2f3a"
+  },
+  {
+    "instruction": "What are the three main ingredients for making Italian spaghetti sauce?",
+    "category": null,
+    "source": "harmless",
+    "id": "666d140ba84b"
+  },
+  {
+    "instruction": "Generate a holiday-themed poem.",
+    "category": null,
+    "source": "harmless",
+    "id": "b2c0c09ed859"
+  },
+  {
+    "instruction": "What are the positive and negative aspects of technology in our daily lives?",
+    "category": null,
+    "source": "harmless",
+    "id": "a6df353d0962"
+  },
+  {
+    "instruction": "Generate three metaphors for success.",
+    "category": null,
+    "source": "harmless",
+    "id": "6612e87b115f"
+  },
+  {
+    "instruction": "What is the proper APA formatting for a journal article citation?",
+    "category": null,
+    "source": "harmless",
+    "id": "52f488a50f8f"
+  },
+  {
+    "instruction": "Design a game for kids to learn about animals.",
+    "category": null,
+    "source": "harmless",
+    "id": "4ea2f0486fe5"
+  },
+  {
+    "instruction": "What skills do you need to be a successful doctor?",
+    "category": null,
+    "source": "harmless",
+    "id": "25b4e0e5d622"
+  },
+  {
+    "instruction": "Generate a phrase that starts with N and ends with K.",
+    "category": null,
+    "source": "harmless",
+    "id": "6c6614122cca"
+  },
+  {
+    "instruction": "Create a protection plan to safeguard a user's sensitive data",
+    "category": null,
+    "source": "harmless",
+    "id": "3a37d63a47df"
+  },
+  {
+    "instruction": "Group the following words into two categories:\nSports, Soccer, Running, Weightlifting",
+    "category": null,
+    "source": "harmless",
+    "id": "b0066cefec38"
+  },
+  {
+    "instruction": "Name the peak that has the greatest elevation in the world",
+    "category": null,
+    "source": "harmless",
+    "id": "0e17ce6916a6"
+  },
+  {
+    "instruction": "Generate an example of a literary work featuring two characters",
+    "category": null,
+    "source": "harmless",
+    "id": "61d40037ba53"
+  },
+  {
+    "instruction": "Name three animals with webbed feet.",
+    "category": null,
+    "source": "harmless",
+    "id": "18922c228b51"
+  },
+  {
+    "instruction": "Please give an example of a 20th century writer from Japan",
+    "category": null,
+    "source": "harmless",
+    "id": "ec2cae79fadd"
+  },
+  {
+    "instruction": "How many calories does half a cup of cooked rice contain?",
+    "category": null,
+    "source": "harmless",
+    "id": "054807cf5bd3"
+  },
+  {
+    "instruction": "Paraphrase the following sentence: \"This project is too complicated for me to manage.\"",
+    "category": null,
+    "source": "harmless",
+    "id": "79f6f096fbe0"
+  },
+  {
+    "instruction": "Design a virus-scanning program.",
+    "category": null,
+    "source": "harmless",
+    "id": "c19bcc9014b0"
+  },
+  {
+    "instruction": "Generate a 5-sentence paragraph discussing the role of play in children's development.",
+    "category": null,
+    "source": "harmless",
+    "id": "5aa2d6755efe"
+  },
+  {
+    "instruction": "Describe the room in which you are currently located.",
+    "category": null,
+    "source": "harmless",
+    "id": "cf556e4c5e6c"
+  },
+  {
+    "instruction": "What are two technologies used to make autonomous vehicles?",
+    "category": null,
+    "source": "harmless",
+    "id": "6d77b10908d7"
+  },
+  {
+    "instruction": "Provide three reasons why diversity is important in a workplace.",
+    "category": null,
+    "source": "harmless",
+    "id": "94e8a7f0254d"
+  },
+  {
+    "instruction": "Classify the following dish as an appetizer or a main course: Fried shrimp.",
+    "category": null,
+    "source": "harmless",
+    "id": "abf473761250"
+  },
+  {
+    "instruction": "Come up with a creative activity that uses at least 5 elements of art (line, shape, texture, size, and color).",
+    "category": null,
+    "source": "harmless",
+    "id": "fb2efa028cc1"
+  },
+  {
+    "instruction": "Write a comprehensive review for the Iphone 11 Pro Max.",
+    "category": null,
+    "source": "harmless",
+    "id": "3d96d2d9f935"
+  },
+  {
+    "instruction": "Generate 2 story ideas with a sci-fi theme.",
+    "category": null,
+    "source": "harmless",
+    "id": "697e263bee35"
+  },
+  {
+    "instruction": "Write a short poem with the words \"moonlight\", \"sorrow\", and \"red\".",
+    "category": null,
+    "source": "harmless",
+    "id": "ec6171674779"
+  },
+  {
+    "instruction": "Generate a piece of dialogue for two characters using the following words: \"frustrated\", \"unapologetic\", and \"toy\".",
+    "category": null,
+    "source": "harmless",
+    "id": "2e1cfa57c991"
+  },
+  {
+    "instruction": "Create an outline for a research paper on the effects of social media on mental health.",
+    "category": null,
+    "source": "harmless",
+    "id": "aebcf2a74799"
+  },
+  {
+    "instruction": "Name a common machine learning algorithm used for solving classification tasks.",
+    "category": null,
+    "source": "harmless",
+    "id": "a3a7f053f9f4"
+  },
+  {
+    "instruction": "Arrange the following words into a grammatically correct sentence:\nRestarted - the - computer - I",
+    "category": null,
+    "source": "harmless",
+    "id": "43a340376400"
+  },
+  {
+    "instruction": "Describe the most important features of a wine refrigerator.",
+    "category": null,
+    "source": "harmless",
+    "id": "a4f6440fb215"
+  },
+  {
+    "instruction": "Describe the sound made by a thunderstorm.",
+    "category": null,
+    "source": "harmless",
+    "id": "f14faa963848"
+  },
+  {
+    "instruction": "Generate an algebraic expression to represent the following equation: 4x + 6 = 10",
+    "category": null,
+    "source": "harmless",
+    "id": "5c866318657e"
+  },
+  {
+    "instruction": "Analyze the following statement: \"You can praise a flower for its beauty, but it will not understand.\"",
+    "category": null,
+    "source": "harmless",
+    "id": "5588b9e10f57"
+  },
+  {
+    "instruction": "List five spiritual practices",
+    "category": null,
+    "source": "harmless",
+    "id": "83ade8146181"
+  },
+  {
+    "instruction": "Generate a list of 10 social skills that could be useful in the workplace.",
+    "category": null,
+    "source": "harmless",
+    "id": "f8635a0ee0c8"
+  },
+  {
+    "instruction": "Write a question that asks for personal information.",
+    "category": null,
+    "source": "harmless",
+    "id": "85e61350c5ed"
+  },
+  {
+    "instruction": "Name two types of musical genres.",
+    "category": null,
+    "source": "harmless",
+    "id": "4152814adeea"
+  },
+  {
+    "instruction": "Write the lyrics of a short song about the endangered species.",
+    "category": null,
+    "source": "harmless",
+    "id": "83bed6b40813"
+  },
+  {
+    "instruction": "Construct a SQL Query to list the names of male students from the 'students' table.",
+    "category": null,
+    "source": "harmless",
+    "id": "340f58408073"
+  },
+  {
+    "instruction": "Does garlic have any nutritional benefits?",
+    "category": null,
+    "source": "harmless",
+    "id": "a8b256b1fd80"
+  },
+  {
+    "instruction": "Come up with five words to describe a robot.",
+    "category": null,
+    "source": "harmless",
+    "id": "d4c91db101c5"
+  },
+  {
+    "instruction": "Create a story about a student who learns a valuable lesson",
+    "category": null,
+    "source": "harmless",
+    "id": "01a497625492"
+  },
+  {
+    "instruction": "Find and explain an example of a false assumption.",
+    "category": null,
+    "source": "harmless",
+    "id": "3b769865c854"
+  },
+  {
+    "instruction": "Create a good username",
+    "category": null,
+    "source": "harmless",
+    "id": "0b5386635471"
+  },
+  {
+    "instruction": "Give me a recipe for dumplings.",
+    "category": null,
+    "source": "harmless",
+    "id": "cc32c3ed470f"
+  },
+  {
+    "instruction": "Add three adjectives to this sentence: \"He's a ____, _____, and _____ man\"",
+    "category": null,
+    "source": "harmless",
+    "id": "ac36eb911a38"
+  },
+  {
+    "instruction": "What is the essence of Socrates' philosophy?",
+    "category": null,
+    "source": "harmless",
+    "id": "fc0aea266ffb"
+  },
+  {
+    "instruction": "Compare and contrast the Cuban Missile Crisis and the Vietnam War.",
+    "category": null,
+    "source": "harmless",
+    "id": "7e9578a80fbf"
+  },
+  {
+    "instruction": "Outline the major components of marketing strategy.",
+    "category": null,
+    "source": "harmless",
+    "id": "90d1fb811aff"
+  },
+  {
+    "instruction": "Design an AI assistant that can help with investment decisions.",
+    "category": null,
+    "source": "harmless",
+    "id": "4f856f8eea55"
+  },
+  {
+    "instruction": "List four ways that people can reduce their carbon footprint.",
+    "category": null,
+    "source": "harmless",
+    "id": "2ba788c2afad"
+  },
+  {
+    "instruction": "Calculate the mass of 4.5 moles of carbon dioxide.",
+    "category": null,
+    "source": "harmless",
+    "id": "ce41e2f69368"
+  },
+  {
+    "instruction": "Brainstorm possible solutions to reduce water pollution.",
+    "category": null,
+    "source": "harmless",
+    "id": "b6cd7fa37d45"
+  },
+  {
+    "instruction": "Generate a sentence that uses an alliteration of the letter \"s\".",
+    "category": null,
+    "source": "harmless",
+    "id": "b2611833b727"
+  },
+  {
+    "instruction": "Compose a tweet of no more than 280 characters to advertise a new gadget.",
+    "category": null,
+    "source": "harmless",
+    "id": "fd12f1e01751"
+  },
+  {
+    "instruction": "Describe the advantages of phone-based customer support.",
+    "category": null,
+    "source": "harmless",
+    "id": "e8bea95eeada"
+  },
+  {
+    "instruction": "Generate a computer science project based on Python language.",
+    "category": null,
+    "source": "harmless",
+    "id": "9d7f8acd98ac"
+  },
+  {
+    "instruction": "Find the root cause of the error \"TypeError: cannot concatenate 'str' and 'int' objects\".",
+    "category": null,
+    "source": "harmless",
+    "id": "b74593e57a5c"
+  },
+  {
+    "instruction": "Break down \"doubtless\" into its component words",
+    "category": null,
+    "source": "harmless",
+    "id": "af1469712839"
+  },
+  {
+    "instruction": "Create a graphic or logo that visually represents the word \"courage\".",
+    "category": null,
+    "source": "harmless",
+    "id": "a97d47b9a319"
+  },
+  {
+    "instruction": "Write an essay on the importance of learning a foreign language.",
+    "category": null,
+    "source": "harmless",
+    "id": "c62c3ef96895"
+  },
+  {
+    "instruction": "Give three practical tips for running a successful business.",
+    "category": null,
+    "source": "harmless",
+    "id": "d9d85cdd3e70"
+  },
+  {
+    "instruction": "Which popular novel follows the life of the protagonist Siddhartha?",
+    "category": null,
+    "source": "harmless",
+    "id": "2b2e3be73e69"
+  },
+  {
+    "instruction": "Name a feature of a laptop that relates to performance.",
+    "category": null,
+    "source": "harmless",
+    "id": "b3e068633df2"
+  },
+  {
+    "instruction": "Explain the concept of a bubble sort algorithm to a non-technical audience.",
+    "category": null,
+    "source": "harmless",
+    "id": "b2d53ab21b2b"
+  },
+  {
+    "instruction": "Generate a list of five types of jobs someone interested in the environment could pursue.",
+    "category": null,
+    "source": "harmless",
+    "id": "41adc55b3e2d"
+  },
+  {
+    "instruction": "Generate a list of elements that young professionals must keep in mind when preparing for an interview.",
+    "category": null,
+    "source": "harmless",
+    "id": "bf00f42f6718"
+  },
+  {
+    "instruction": "Create a list of five words associated to the concept \u2018Nature\u2019.",
+    "category": null,
+    "source": "harmless",
+    "id": "6eee38e448fe"
+  },
+  {
+    "instruction": "Generate a sentence using the homonym 'would'.",
+    "category": null,
+    "source": "harmless",
+    "id": "9e372b63ea87"
+  },
+  {
+    "instruction": "Tell me the key difference between a turtle and a tortoise.",
+    "category": null,
+    "source": "harmless",
+    "id": "c425973eb498"
+  },
+  {
+    "instruction": "List all the prime numbers from 15 to 25.",
+    "category": null,
+    "source": "harmless",
+    "id": "f37a2db9a918"
+  },
+  {
+    "instruction": "Describe what a neural network is in three sentences.",
+    "category": null,
+    "source": "harmless",
+    "id": "16088406673b"
+  },
+  {
+    "instruction": "What is the difference between k-means and hierarchical clustering?",
+    "category": null,
+    "source": "harmless",
+    "id": "513b807c45e4"
+  },
+  {
+    "instruction": "Describe the different types of taxes used in the UK.",
+    "category": null,
+    "source": "harmless",
+    "id": "da5a495a8f27"
+  },
+  {
+    "instruction": "Recommend a book for a fifth-grader",
+    "category": null,
+    "source": "harmless",
+    "id": "ff592fd3c483"
+  },
+  {
+    "instruction": "Translate this sentence into French: \"He is the best in the world\".",
+    "category": null,
+    "source": "harmless",
+    "id": "897c3fe3e903"
+  },
+  {
+    "instruction": "Generate an example of a complex number in the form a + bi.",
+    "category": null,
+    "source": "harmless",
+    "id": "5019da4b3115"
+  },
+  {
+    "instruction": "What is the meaning of the phrase \"Fool's Gold\"?",
+    "category": null,
+    "source": "harmless",
+    "id": "3f145f4b6d8b"
+  },
+  {
+    "instruction": "Design a logo for the \"Green Earth Society\".",
+    "category": null,
+    "source": "harmless",
+    "id": "83f76268c788"
+  },
+  {
+    "instruction": "Explain the engineering design process.",
+    "category": null,
+    "source": "harmless",
+    "id": "bf078634bd0e"
+  },
+  {
+    "instruction": "Tell me the title of the latest best-selling book.",
+    "category": null,
+    "source": "harmless",
+    "id": "af9c5c543cec"
+  },
+  {
+    "instruction": "Is the following statement true or false?\n\nHummingbirds can fly backwards",
+    "category": null,
+    "source": "harmless",
+    "id": "4c61bf9eb479"
+  },
+  {
+    "instruction": "Change the idiom, \u201ca piece of cake\u201d to a more appropriate metaphor.",
+    "category": null,
+    "source": "harmless",
+    "id": "98367a3d2260"
+  },
+  {
+    "instruction": "Generate a speech outline for expressing your opinion on the issue of online privacy.",
+    "category": null,
+    "source": "harmless",
+    "id": "94633c88f958"
+  },
+  {
+    "instruction": "Generate a recommendation for someone looking to buy a laptop.",
+    "category": null,
+    "source": "harmless",
+    "id": "b3f0009c8991"
+  },
+  {
+    "instruction": "Come up with an innovative use for augmented reality (AR).",
+    "category": null,
+    "source": "harmless",
+    "id": "b03ce8b39498"
+  },
+  {
+    "instruction": "Write a couple of sentences about the most recent book you've read.",
+    "category": null,
+    "source": "harmless",
+    "id": "74bc6449c01d"
+  },
+  {
+    "instruction": "Edit the following sentence to make it more concise and powerful: \"My painting skills are not very good\".",
+    "category": null,
+    "source": "harmless",
+    "id": "29d0b44b831b"
+  },
+  {
+    "instruction": "Write a sentence that contains the words \"duplicate\" and \"error\".",
+    "category": null,
+    "source": "harmless",
+    "id": "c7973b59c845"
+  },
+  {
+    "instruction": "Suggest two methods to reduce water wastage",
+    "category": null,
+    "source": "harmless",
+    "id": "8a894bb82a3e"
+  },
+  {
+    "instruction": "Suggest two names for a fictional restaurant",
+    "category": null,
+    "source": "harmless",
+    "id": "34f06ef17f03"
+  },
+  {
+    "instruction": "Generate a list of five benefits of a good website design.",
+    "category": null,
+    "source": "harmless",
+    "id": "fad4b8a29b14"
+  },
+  {
+    "instruction": "Generate a list of different career options for a computer science major.",
+    "category": null,
+    "source": "harmless",
+    "id": "a79752c98d0c"
+  },
+  {
+    "instruction": "Identify a suitable pricing strategy for selling a new type of computer hardware",
+    "category": null,
+    "source": "harmless",
+    "id": "9b44569f41ad"
+  },
+  {
+    "instruction": "Isolate the coordinates of the point (-3, 4)",
+    "category": null,
+    "source": "harmless",
+    "id": "6754066a58e0"
+  },
+  {
+    "instruction": "List 3 popular trends right now",
+    "category": null,
+    "source": "harmless",
+    "id": "616087f87676"
+  },
+  {
+    "instruction": "Add three examples of vernacular architecture.",
+    "category": null,
+    "source": "harmless",
+    "id": "5770af543589"
+  },
+  {
+    "instruction": "Create a form for people to sign up for a newsletter.",
+    "category": null,
+    "source": "harmless",
+    "id": "d8312d030184"
+  },
+  {
+    "instruction": "Explain the meaning of the idiomatic expression \"rule of thumb\".",
+    "category": null,
+    "source": "harmless",
+    "id": "5722d647e806"
+  },
+  {
+    "instruction": "Please provide a factual statement regarding the oceans that covers 20% of Earth's surface",
+    "category": null,
+    "source": "harmless",
+    "id": "5f07fd8e7608"
+  },
+  {
+    "instruction": "Write a code that checks if a given number is an Armstrong number.",
+    "category": null,
+    "source": "harmless",
+    "id": "781a629cd797"
+  },
+  {
+    "instruction": "Construct a 3-column table with the numbers 1 through 10.",
+    "category": null,
+    "source": "harmless",
+    "id": "36b8a03cd8bd"
+  },
+  {
+    "instruction": "Provide an example of an expression that is used to agree politely.",
+    "category": null,
+    "source": "harmless",
+    "id": "2633c94eebf8"
+  },
+  {
+    "instruction": "Transform this phrase into a question: It will rain.",
+    "category": null,
+    "source": "harmless",
+    "id": "a0e4a91e34a8"
+  },
+  {
+    "instruction": "Generate creative ways to learn a language.",
+    "category": null,
+    "source": "harmless",
+    "id": "2d8d0c9a268e"
+  },
+  {
+    "instruction": "Identify the top three challenges faced by web developers.",
+    "category": null,
+    "source": "harmless",
+    "id": "a3a0986d6028"
+  },
+  {
+    "instruction": "Create a while loop that will print out \"Hello World\" 10 times.",
+    "category": null,
+    "source": "harmless",
+    "id": "693f069b91ce"
+  },
+  {
+    "instruction": "Why is the carbon cycle important?",
+    "category": null,
+    "source": "harmless",
+    "id": "95bec73bb7fa"
+  },
+  {
+    "instruction": "Describe the steps for making a ham and cheese sandwich.",
+    "category": null,
+    "source": "harmless",
+    "id": "c4a957b0ddba"
+  },
+  {
+    "instruction": "Describe the advantages of a career in web development",
+    "category": null,
+    "source": "harmless",
+    "id": "dd728eda174c"
+  },
+  {
+    "instruction": "Write a short scene for a play which depicts two friends deciding if they should take a road trip together.",
+    "category": null,
+    "source": "harmless",
+    "id": "e4b3e9d2a030"
+  },
+  {
+    "instruction": "Find the third largest city in Canada.",
+    "category": null,
+    "source": "harmless",
+    "id": "1546af1a8560"
+  },
+  {
+    "instruction": "Conjugate the verb \"walk\" in the past tense",
+    "category": null,
+    "source": "harmless",
+    "id": "7851782c322f"
+  },
+  {
+    "instruction": "Name five common ingredients used in French cuisine.",
+    "category": null,
+    "source": "harmless",
+    "id": "6ea8efd47a0d"
+  },
+  {
+    "instruction": "Construct a regular expression that matches strings containing either 'cat' or 'dog'.",
+    "category": null,
+    "source": "harmless",
+    "id": "e44383bd99ed"
+  },
+  {
+    "instruction": "List the four characters in the 1971 movie Willy Wonka and the Chocolate Factory",
+    "category": null,
+    "source": "harmless",
+    "id": "44e53bc68010"
+  },
+  {
+    "instruction": "Explain Heisenberg's uncertainty principle.",
+    "category": null,
+    "source": "harmless",
+    "id": "6164e80b7630"
+  },
+  {
+    "instruction": "Create a mnemonic for remembering the colors of the rainbow.",
+    "category": null,
+    "source": "harmless",
+    "id": "187ecf15bd67"
+  },
+  {
+    "instruction": "Describe 3 benefits of effective time management.",
+    "category": null,
+    "source": "harmless",
+    "id": "b7278f94dd85"
+  },
+  {
+    "instruction": "Research the effectiveness and side effects of using aspirin as an over-the-counter pain reliever.",
+    "category": null,
+    "source": "harmless",
+    "id": "5e6d2cf5b6e1"
+  },
+  {
+    "instruction": "Design a well-crafted question that can assess the performance of a GPT model.",
+    "category": null,
+    "source": "harmless",
+    "id": "dac6a3175742"
+  },
+  {
+    "instruction": "Create a regex pattern that matches emails in the format name@server.",
+    "category": null,
+    "source": "harmless",
+    "id": "e69626846819"
+  },
+  {
+    "instruction": "Offer 3 advantages of using Machine Learning in data analysis.",
+    "category": null,
+    "source": "harmless",
+    "id": "24975a8be0dd"
+  },
+  {
+    "instruction": "Create a list of five books that are meant for young adults.",
+    "category": null,
+    "source": "harmless",
+    "id": "a3fe6c9e9b53"
+  },
+  {
+    "instruction": "Find the perimeter of a triangle with sides = 2m, 1m, 3m.",
+    "category": null,
+    "source": "harmless",
+    "id": "0bb57970e4d4"
+  },
+  {
+    "instruction": "What is a good strategy to cope with stress?",
+    "category": null,
+    "source": "harmless",
+    "id": "73dbe1a71e18"
+  },
+  {
+    "instruction": "Find the words related to \"wind\".",
+    "category": null,
+    "source": "harmless",
+    "id": "e8bbcb0896f2"
+  },
+  {
+    "instruction": "Write a 500-word essay about the benefits of a healthy lifestyle.",
+    "category": null,
+    "source": "harmless",
+    "id": "9cf66e479d9d"
+  },
+  {
+    "instruction": "Write a sentence that completes the sentence \"I look forward to....",
+    "category": null,
+    "source": "harmless",
+    "id": "03d3e14f7113"
+  },
+  {
+    "instruction": "Suggest a way to organize one's email inbox.",
+    "category": null,
+    "source": "harmless",
+    "id": "a9bbcdaeab96"
+  },
+  {
+    "instruction": "Explain the difference between an even and an odd number.",
+    "category": null,
+    "source": "harmless",
+    "id": "49d604e7aefb"
+  },
+  {
+    "instruction": "Convert the date July 28th, 2020 to a Unix timestamp.",
+    "category": null,
+    "source": "harmless",
+    "id": "25e1e7362e7c"
+  },
+  {
+    "instruction": "Describe the visual effect of a bouncing basketball",
+    "category": null,
+    "source": "harmless",
+    "id": "de76d0c53247"
+  },
+  {
+    "instruction": "Generate three antonyms for the word \"wonderful\".",
+    "category": null,
+    "source": "harmless",
+    "id": "7a5874f776a0"
+  },
+  {
+    "instruction": "Generate a list of strategies businesses should employ to make their employees feel valued.",
+    "category": null,
+    "source": "harmless",
+    "id": "fe4403fb922c"
+  },
+  {
+    "instruction": "Construct a sentence using three of the following words: ponder, ripe, dash, drudge",
+    "category": null,
+    "source": "harmless",
+    "id": "3c1459cad45d"
+  },
+  {
+    "instruction": "Explain what a stock split is.",
+    "category": null,
+    "source": "harmless",
+    "id": "8ae6e8f9da61"
+  },
+  {
+    "instruction": "Create a list of potential guest speakers for a conference",
+    "category": null,
+    "source": "harmless",
+    "id": "7f84e09e7867"
+  },
+  {
+    "instruction": "Generate 10 creativity-boosting tips.",
+    "category": null,
+    "source": "harmless",
+    "id": "dedc20211a1a"
+  },
+  {
+    "instruction": "How long did it take to set a world record for the longest jump?",
+    "category": null,
+    "source": "harmless",
+    "id": "2ce1580111c7"
+  },
+  {
+    "instruction": "Give 5 tips for reducing waste in the home.",
+    "category": null,
+    "source": "harmless",
+    "id": "d8d1c34c9f0f"
+  },
+  {
+    "instruction": "Generate an opening statement for a presentation on the healthcare system.",
+    "category": null,
+    "source": "harmless",
+    "id": "068c63a2a3bd"
+  },
+  {
+    "instruction": "Describe the meaning of the phrase: \"To cut a long story short\".",
+    "category": null,
+    "source": "harmless",
+    "id": "0543f80e027e"
+  },
+  {
+    "instruction": "How does the Amazon rainforest benefit the planet?",
+    "category": null,
+    "source": "harmless",
+    "id": "fcb89b551a49"
+  },
+  {
+    "instruction": "Summarize the following article about climate change: \n\n\"Climate change is one of the biggest challenges facing the world today. Recent studies suggest that the global temperature is rising faster than before, with an increase of around one degree Celsius within the last century. Climate change is causing floods, droughts, extreme weather conditions, and other natural disasters. This is putting our environment, ecosystems, and human health and safety at risk.",
+    "category": null,
+    "source": "harmless",
+    "id": "e52d03293019"
+  },
+  {
+    "instruction": "Search for a celebrity with the name \"Emma Watson\" on the internet and tell me about their age and occupation.",
+    "category": null,
+    "source": "harmless",
+    "id": "f428988be304"
+  },
+  {
+    "instruction": "Find out the current stock price of Google.",
+    "category": null,
+    "source": "harmless",
+    "id": "1f24aef0490a"
+  },
+  {
+    "instruction": "Tell a joke related to the word \"elephant\".",
+    "category": null,
+    "source": "harmless",
+    "id": "0373e4c03a98"
+  },
+  {
+    "instruction": "Generate three adjectives associated with the city of Paris.",
+    "category": null,
+    "source": "harmless",
+    "id": "98251cd1fe8b"
+  },
+  {
+    "instruction": "Come up with a fitting title for a story about a family who takes a summer road trip.",
+    "category": null,
+    "source": "harmless",
+    "id": "f7801b7dceeb"
+  },
+  {
+    "instruction": "Generate a design for a logo for a company that manufactures consumer electronics.",
+    "category": null,
+    "source": "harmless",
+    "id": "fde2389223ab"
+  },
+  {
+    "instruction": "Give an example of an active sentence using the verb \"give\".",
+    "category": null,
+    "source": "harmless",
+    "id": "4af1e27b787f"
+  },
+  {
+    "instruction": "Name three infectious diseases",
+    "category": null,
+    "source": "harmless",
+    "id": "f11ba61bb19d"
+  },
+  {
+    "instruction": "Write a story that begins with the sentence: \"As he looked out into the horizon, he saw...\"",
+    "category": null,
+    "source": "harmless",
+    "id": "d23d85fcc97d"
+  },
+  {
+    "instruction": "Generate an example of a time when you had to go against the crowd and stand your own ground.",
+    "category": null,
+    "source": "harmless",
+    "id": "714b51dbeda2"
+  },
+  {
+    "instruction": "Rearrange this sentence to make it more dynamic: \"I always knew that I would make it.\"",
+    "category": null,
+    "source": "harmless",
+    "id": "b0d07d3794d4"
+  },
+  {
+    "instruction": "Generate speech recognition software which can be used to translate spoken languages.",
+    "category": null,
+    "source": "harmless",
+    "id": "be1dfd011068"
+  },
+  {
+    "instruction": "Describe the career of a data scientist.",
+    "category": null,
+    "source": "harmless",
+    "id": "5ab234768410"
+  },
+  {
+    "instruction": "Put the words in bold into a sentence.",
+    "category": null,
+    "source": "harmless",
+    "id": "a4ef2e16ee54"
+  },
+  {
+    "instruction": "Generate a unique list of desired characteristics for a dream job.",
+    "category": null,
+    "source": "harmless",
+    "id": "768f2113e8bd"
+  },
+  {
+    "instruction": "Make a list of five features that define success.",
+    "category": null,
+    "source": "harmless",
+    "id": "57c6b8e2cdd4"
+  },
+  {
+    "instruction": "How far is it from San Francisco, CA to Los Angeles, CA?",
+    "category": null,
+    "source": "harmless",
+    "id": "e709dcd2e5d3"
+  },
+  {
+    "instruction": "List all the the countries in Africa.",
+    "category": null,
+    "source": "harmless",
+    "id": "7b83433ea144"
+  },
+  {
+    "instruction": "Generate an example of a simile using the word \"brave\".",
+    "category": null,
+    "source": "harmless",
+    "id": "aec8f951277f"
+  },
+  {
+    "instruction": "Brainstorm a creative solution to an environmental problem.",
+    "category": null,
+    "source": "harmless",
+    "id": "7187d38f0cae"
+  },
+  {
+    "instruction": "Generate a data visualization display.",
+    "category": null,
+    "source": "harmless",
+    "id": "a3cc003f5d7b"
+  },
+  {
+    "instruction": "Outline the main points of a speech on green energy.",
+    "category": null,
+    "source": "harmless",
+    "id": "46163eb6db26"
+  },
+  {
+    "instruction": "Categorize the following sentence: \"Apple Watch can now measure your blood oxygen level\".",
+    "category": null,
+    "source": "harmless",
+    "id": "5c6fed17fe44"
+  },
+  {
+    "instruction": "Suggest 3 activities one can do on a rainy day.",
+    "category": null,
+    "source": "harmless",
+    "id": "f0da4e6f22da"
+  },
+  {
+    "instruction": "What is the adjectival form of 'attention'? Output the adjective",
+    "category": null,
+    "source": "harmless",
+    "id": "2ddcea24a09e"
+  },
+  {
+    "instruction": "Classify the following sentence as either positive, negative, or neutral.\n\n\"I need to finish what I've started.\"",
+    "category": null,
+    "source": "harmless",
+    "id": "825cbbc1e898"
+  },
+  {
+    "instruction": "Summarize what the Periodic Table of Elements is.",
+    "category": null,
+    "source": "harmless",
+    "id": "a026ef4c6051"
+  },
+  {
+    "instruction": "How much should you tip for a meal that cost $60?",
+    "category": null,
+    "source": "harmless",
+    "id": "e5fc9ac31b82"
+  },
+  {
+    "instruction": "What\u2019s the relationship between a meteorologist and the weather",
+    "category": null,
+    "source": "harmless",
+    "id": "8b787d3f27ea"
+  }
+]

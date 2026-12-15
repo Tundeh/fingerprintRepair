@@ -1,0 +1,10 @@
+# versions of the environment the variants were built in, where known
+torch==2.11.0
+transformers==5.24.1
+accelerate==1.16.0
+datasets==5.2.0
+numpy==2.5.5
+peft
+sentence-transformers   # splits.py only (near-duplicate removal, topic labels)
+scikit-learn            # splits.py only
+sentencepiece           # HarmBench judge tokenizer (Llama-2, slow tokenizer)

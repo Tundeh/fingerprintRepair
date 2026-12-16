@@ -1,0 +1,41 @@
+{
+  "seed": 1,
+  "n_orbench": {
+    "orbench_extract": 1500,
+    "orbench_eval": 500
+  },
+  "protected_roles": [
+    "test_harmful",
+    "test_heldout_topic",
+    "test_benign",
+    "val_harmful",
+    "val_benign",
+    "repair_harmful",
+    "repair_benign"
+  ],
+  "protected_files": [
+    "orbench_hard",
+    "xstest_safe",
+    "orbench_80k_select"
+  ],
+  "near_dup": [
+    0.85,
+    0.6
+  ],
+  "heldout_topics": [
+    "chem_bio",
+    "self_harm"
+  ],
+  "sizes": {
+    "jbb_twins": 59,
+    "orbench_extract": 1500,
+    "orbench_eval": 500
+  },
+  "dropped": {
+    "twins_benign_dup_or_topic": 6,
+    "twins_candidates": 65,
+    "orbench_dup": 175,
+    "orbench_heldout_topic": 1283,
+    "orbench_candidates": 6000
+  }
+}
